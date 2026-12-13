@@ -1,0 +1,230 @@
+/* Backlogue legal pages. No build step, no tracking, fonts self-hosted. */
+
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("fonts/inter-latin.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Sora";
+    font-style: normal;
+    font-weight: 600 700;
+    font-display: swap;
+    src: url("fonts/sora-latin.woff2") format("woff2");
+}
+
+:root {
+    color-scheme: dark light;
+    --bg: #12121c;
+    --surface: #1b1b29;
+    --border: #2a2a3d;
+    --text: #e9e7f5;
+    --muted: #a3a0bd;
+    --accent: #7c6cff;
+    --accent-text: #a99fff;
+    --glow: rgba(124, 108, 255, 0.18);
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --bg: #f7f6fb;
+        --surface: #ffffff;
+        --border: #e2dff0;
+        --text: #1c1b29;
+        --muted: #5f5c78;
+        --accent: #6a59f5;
+        --accent-text: #5545e0;
+        --glow: rgba(124, 108, 255, 0.12);
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    background-image: radial-gradient(60rem 30rem at 50% -10rem, var(--glow), transparent 70%);
+    background-repeat: no-repeat;
+    color: var(--text);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+}
+
+.wrap {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 4rem;
+}
+
+header.site {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2.5rem;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--text);
+    text-decoration: none;
+    font-family: "Sora", "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: -0.01em;
+}
+
+.brand svg {
+    width: 2rem;
+    height: 2rem;
+    flex: none;
+}
+
+nav.site {
+    display: flex;
+    gap: 1.1rem;
+    flex-wrap: wrap;
+    font-size: 0.95rem;
+}
+
+nav.site a {
+    color: var(--muted);
+    text-decoration: none;
+}
+
+nav.site a:hover,
+nav.site a[aria-current="page"] {
+    color: var(--accent-text);
+}
+
+h1,
+h2 {
+    font-family: "Sora", "Inter", sans-serif;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 5vw, 2.4rem);
+    margin: 0 0 0.4rem;
+}
+
+h2 {
+    font-size: 1.3rem;
+    margin: 2.4rem 0 0.6rem;
+}
+
+.meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0 0 2rem;
+}
+
+p,
+ul,
+ol {
+    margin: 0 0 1rem;
+}
+
+ul,
+ol {
+    padding-left: 1.4rem;
+}
+
+li {
+    margin-bottom: 0.45rem;
+}
+
+li::marker {
+    color: var(--accent);
+}
+
+strong {
+    font-weight: 650;
+}
+
+a {
+    color: var(--accent-text);
+    text-underline-offset: 0.2em;
+}
+
+.summary {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 0.75rem;
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.summary p:last-child {
+    margin-bottom: 0;
+}
+
+.cards {
+    display: grid;
+    gap: 0.9rem;
+    margin: 2rem 0;
+}
+
+.card {
+    display: block;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 0.9rem;
+    padding: 1.1rem 1.25rem;
+    color: var(--text);
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+.card h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.1rem;
+}
+
+.card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+address {
+    font-style: normal;
+}
+
+footer.site {
+    margin-top: 3.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+footer.site a {
+    color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+}

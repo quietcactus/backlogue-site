@@ -25,15 +25,16 @@
 <h1>Backlogue privacy policy</h1>
 <p class="meta">Effective <time datetime="2026-12-15">December 15, 2026</time></p>
 <p>Backlogue is a personal journal for the games, manga, anime, visual novels, books, movies and TV shows you play, read and watch. It is made by quietcactus, an independent developer. This policy explains what data the app handles, where it goes, and how you can delete it.</p>
-<div class="summary"><p><strong>The short version:</strong> your library, notes, ratings and photos live on your phone. Backlogue has no accounts, no servers of its own, no analytics, no ads and no tracking. The developer never receives your journal. A few features send limited information directly from your phone to the services that power them, and only when you use those features.</p></div>
+<div class="summary"><p><strong>The short version:</strong> your library, notes, ratings and photos live on your phone. Backlogue has no accounts, no analytics, no ads and no tracking. The developer never receives your journal. A few features send limited information from your phone to the services that power them, and only when you use those features. Game searches pass through a small lookup relay run by the developer, which keeps no record of who searched.</p></div>
 
 <h2>Data stored on your device</h2>
-<p>Everything you add to Backlogue is stored only on your device: entries, progress, notes, ratings, tags, lists, screenshots and photos you save, and your settings. This includes any API keys you enter for IGDB (Twitch) or Steam, which are kept on the device and excluded from Android backups.</p>
+<p>Everything you add to Backlogue is stored only on your device: entries, progress, notes, ratings, tags, lists, screenshots and photos you save, and your settings. This includes any API keys you enter for Steam, or your own optional IGDB (Twitch) keys, which are kept on the device and excluded from Android backups.</p>
 <p>Notifications (such as new chapter or episode alerts) are created on your device. No push notification service is used.</p>
 
 <h2>Data that leaves your device</h2>
-<p>Backlogue does not run a server. When you use the features below, your phone talks directly to the service involved over an encrypted (HTTPS) connection. Like any internet request, the service can see your IP address and basic device information such as the app's name and version.</p>
-<p><strong>Looking up titles.</strong> When you search for something to add, the text you type is sent to the matching service: IGDB (games, through Twitch's API using the keys you provide), AniList (anime and manga), MangaUpdates (manga chapter counts), Open Library (books) or Trakt (movies and TV shows, using the app's own Trakt key; no Trakt account or sign-in is needed). Cover images are downloaded from those services.</p>
+<p>When you use the features below, your phone talks to the service involved over an encrypted (HTTPS) connection. Most requests go straight to that service; game lookups go through Backlogue's lookup relay, described below. Like any internet request, the service can see your IP address and basic device information such as the app's name and version.</p>
+<p><strong>Looking up titles.</strong> When you search for something to add, the text you type is sent to the matching service: IGDB (games and visual novels, through Backlogue's lookup relay), AniList (anime and manga), MangaUpdates (manga chapter counts), Open Library (books) or Trakt (movies and TV shows, using the app's own Trakt key; no Trakt account or sign-in is needed). Cover images are downloaded from those services.</p>
+<p><strong>Game lookups.</strong> Game and visual novel searches go through Backlogue's lookup relay, a small service the developer runs on Cloudflare Workers. It passes your search text (or, when refreshing details, the IGDB IDs of games in your library) on to IGDB using Backlogue's own IGDB key, and sends back IGDB's results. It keeps no record of what you searched or who searched. It holds only a temporary cache of IGDB's answers, for up to a day, shared by everyone and not linked to any person or device, and it uses your IP address only briefly to limit how many requests one device can make. Cloudflare processes these requests on the developer's behalf under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>. If you enter your own IGDB (Twitch) keys in Settings, game lookups skip the relay and go directly to IGDB.</p>
 <p><strong>Keeping entries up to date.</strong> For features you turn on, such as release countdowns, new chapter and episode alerts, and Steam sync, the app periodically sends the IDs or titles of the relevant entries to the same services to fetch release dates, chapter counts, airing times, playtime and achievements. Your notes are never sent.</p>
 <p><strong>Importing lists.</strong> If you import from Steam, your Steam ID or profile name and your own Steam API key are sent to Steam. If you import from AniList, the AniList username you enter is sent to AniList. A MyAnimeList import reads an export file on your device and sends nothing.</p>
 <p>These services handle requests under their own privacy policies. Backlogue does not send them anything beyond what each request needs, and does not share your data with anyone else.</p>
@@ -59,10 +60,10 @@
 <p>Your journal is kept in the app's private storage on your device, which other apps cannot read. Everything Backlogue sends over the internet travels over encrypted (HTTPS) connections. No system is perfectly secure, so please keep your phone locked and your API keys private.</p>
 
 <h2>How long data is kept</h2>
-<p>Your data stays on your device until you delete it or uninstall the app. A Drive backup stays in your own Google Drive until you delete it. The developer keeps no copy of your data. Google Play keeps its own purchase records, and lookup services keep their own request logs, under their own policies.</p>
+<p>Your data stays on your device until you delete it or uninstall the app. A Drive backup stays in your own Google Drive until you delete it. The developer keeps no copy of your data. Backlogue's lookup relay keeps cached IGDB answers for up to a day; they contain nothing about who searched. Google Play keeps its own purchase records, and lookup services keep their own request logs, under their own policies.</p>
 
 <h2>Where data is processed</h2>
-<p>The services Backlogue connects to (IGDB and Twitch, AniList, MangaUpdates, Open Library, Trakt, Steam and Google) may process requests in the United States or other countries. Your phone sends those requests directly to them, only when you use the related feature.</p>
+<p>The services Backlogue connects to (Backlogue's lookup relay on Cloudflare, IGDB and Twitch, AniList, MangaUpdates, Open Library, Trakt, Steam and Google) may process requests in the United States or other countries. Your phone sends those requests only when you use the related feature.</p>
 
 <h2>Google API services</h2>
 <p>Backlogue's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from your Google Drive is used only to save and restore your own Backlogue backup. It is never used for advertising, never sold, never read by a person, and never transferred to anyone else.</p>
@@ -73,7 +74,7 @@
 <p><strong>California and other US state laws.</strong> Backlogue does not sell or share personal information, and does not use it for targeted advertising or profiling.</p>
 
 <h2>Children</h2>
-<p>Backlogue is not directed at children under 13 and does not knowingly collect personal information from them. In countries where a higher age applies (such as 16 in some EU countries), Backlogue is not directed at children under that age. The developer receives no personal information through the app, but if you believe a child's information has been sent to us, email us and we will delete it.</p>
+<p>Backlogue is not directed at children under 13 and does not knowingly collect personal information from them. In countries where a higher age applies (such as 16 in some EU countries), Backlogue is not directed at children under that age. The developer does not knowingly receive personal information through the app, but if you believe a child's information has been sent to us, email us and we will delete it.</p>
 
 <h2 id="delete">How to delete your data</h2>
 <p>Because your data is stored on your device, you are in control of it:</p>
@@ -81,7 +82,7 @@
 <li><strong>Delete individual entries</strong> from within the app at any time.</li>
 <li><strong>Delete everything</strong> by clearing the app's storage (Android Settings &gt; Apps &gt; Backlogue &gt; Storage &gt; Clear storage) or by uninstalling the app.</li>
 <li><strong>Delete your Drive backup</strong> by turning off Drive backup in the app, then opening Google Drive on the web, going to Settings &gt; Manage apps, finding Backlogue and choosing Delete hidden app data. You can also remove Backlogue's access in your Google account's security settings.</li>
-<li><strong>Disconnect Steam or IGDB</strong> in the app's Settings to remove the stored keys.</li>
+<li><strong>Remove your Steam key or your own IGDB key</strong> in the app's Settings to delete the stored keys.</li>
 </ul>
 <p>The developer does not hold a copy of your journal, so there is nothing to delete on our side. If you have questions or want help, email <a href="mailto:support.backlogue@gmail.com">support.backlogue@gmail.com</a> and we will respond within 30 days. Step-by-step instructions are also on the <a href="../delete-data/">delete your data</a> page.</p>
 

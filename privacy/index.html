@@ -23,7 +23,7 @@
 </header>
 <main>
 <h1>Backlogue privacy policy</h1>
-<p class="meta">Effective <time datetime="2026-12-15">December 15, 2026</time></p>
+<p class="meta">Effective <time datetime="2026-12-16">December 16, 2026</time></p>
 <p>Backlogue is a personal journal for the games, manga, anime, visual novels, books, movies and TV shows you play, read and watch. It is made by quietcactus, an independent developer. This policy explains what data the app handles, where it goes, and how you can delete it.</p>
 <div class="summary"><p><strong>The short version:</strong> your library, notes, ratings and photos live on your phone. Backlogue has no accounts, no analytics, no ads and no tracking. The developer never receives your journal. A few features send limited information from your phone to the services that power them, and only when you use those features. Game searches pass through a small lookup relay run by the developer, which keeps no record of who searched.</p></div>
 
@@ -37,6 +37,7 @@
 <p><strong>Game lookups.</strong> Game and visual novel searches go through Backlogue's lookup relay, a small service the developer runs on Cloudflare Workers. It passes your search text (or, when refreshing details, the IGDB IDs of games in your library) on to IGDB using Backlogue's own IGDB key, and sends back IGDB's results. It keeps no record of what you searched or who searched. It holds only a temporary cache of IGDB's answers, for up to a day, shared by everyone and not linked to any person or device, and it uses your IP address only briefly to limit how many requests one device can make. Cloudflare processes these requests on the developer's behalf under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>. If you enter your own IGDB (Twitch) keys in Settings, game lookups skip the relay and go directly to IGDB.</p>
 <p><strong>Keeping entries up to date.</strong> For features you turn on, such as release countdowns, new chapter and episode alerts, and Steam sync, the app periodically sends the IDs or titles of the relevant entries to the same services to fetch release dates, chapter counts, airing times, playtime and achievements. Your notes are never sent.</p>
 <p><strong>Importing lists.</strong> If you import from Steam, your Steam ID or profile name and your own Steam API key are sent to Steam. If you import from AniList, the AniList username you enter is sent to AniList. A MyAnimeList import reads an export file on your device and sends nothing.</p>
+<p><strong>Link titles.</strong> When you save a link in Backlogue, your phone loads that page once in the background to read its title, so the link shows the page's name instead of only the site's address. Links saved before this feature, or while the page couldn't be reached, are looked up the next time you open their entry. The website receives an ordinary page request for that address, as it would if you opened it in a browser. Nothing else from your journal is sent, and the title is stored only on your phone.</p>
 <p>These services handle requests under their own privacy policies. Backlogue does not send them anything beyond what each request needs, and does not share your data with anyone else.</p>
 
 <h2>Google Drive backup (optional)</h2>
@@ -63,7 +64,7 @@
 <p>Your data stays on your device until you delete it or uninstall the app. A Drive backup stays in your own Google Drive until you delete it. The developer keeps no copy of your data. Backlogue's lookup relay keeps cached IGDB answers for up to a day; they contain nothing about who searched. Google Play keeps its own purchase records, and lookup services keep their own request logs, under their own policies.</p>
 
 <h2>Where data is processed</h2>
-<p>The services Backlogue connects to (Backlogue's lookup relay on Cloudflare, IGDB and Twitch, AniList, MangaUpdates, Open Library, Trakt, Steam and Google) may process requests in the United States or other countries. Your phone sends those requests only when you use the related feature.</p>
+<p>The services Backlogue connects to (Backlogue's lookup relay on Cloudflare, IGDB and Twitch, AniList, MangaUpdates, Open Library, Trakt, Steam and Google, and the websites you save links to) may process requests in the United States or other countries. Your phone sends those requests only when you use the related feature.</p>
 
 <h2>Google API services</h2>
 <p>Backlogue's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from your Google Drive is used only to save and restore your own Backlogue backup. It is never used for advertising, never sold, never read by a person, and never transferred to anyone else.</p>

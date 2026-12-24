@@ -42,15 +42,9 @@
 
 <h2 id="usage">Usage data (optional)</h2>
 <p>After you've added a few entries, Backlogue asks once whether you'd like to share how you use the app. Nothing is sent unless you say yes, and you can change your answer at any time with <strong>Share usage data</strong> in Settings. The developer uses it only to learn which features people use and what to improve.</p>
-<p>If you turn it on, the app sends events such as adding an entry (its type, not its title), using a feature, making a backup, or opening or buying Pro. They go to Google Analytics for Firebase, which also records:</p>
-<ul>
-<li>a random ID that is not tied to your name, email address or Google account,</li>
-<li>your phone's model, Android version and language, and the app's version,</li>
-<li>your approximate location, worked out from your IP address,</li>
-<li>when you open, update or remove the app, and Pro purchases made in it (product and price).</li>
-</ul>
-<p>Titles, notes, images, ratings, tags, lists and searches are never sent. The advertising ID is not collected, and the data is not used for ads. See what's shared in the app under Settings &gt; Share usage data &gt; See what's shared.</p>
-<p>Google processes this data on the developer's behalf, as described in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. Turning the switch off stops the sharing and deletes the random ID from your phone.</p>
+<p>If you turn it on, the app sends events such as adding an entry (its type, not its title), using a feature, making a backup, or opening or buying Pro. Each one carries the time, the app's version and a random ID that is not tied to your name, email address or any account.</p>
+<p>Titles, notes, images, ratings, tags, lists and searches are never sent, and neither are your phone's model, its advertising ID or your location. The data is not used for ads. The app lists what's shared under Settings &gt; Share usage data &gt; See what's shared.</p>
+<p>The events go to PostHog, an analytics service that stores them on the developer's behalf under the <a href="https://posthog.com/privacy">PostHog privacy policy</a>. Like any internet request, they arrive from your IP address, which PostHog is set to discard rather than store. Turning the switch off stops the sharing, and deletes the random ID and anything not sent yet from your phone.</p>
 
 <h2>Google Drive backup (optional)</h2>
 <p>If you back up to Google Drive, Backlogue asks for permission to use a hidden app folder in your own Google Drive (the drive.appdata scope). Your library, notes and saved images are copied there so you can restore them later. This happens when you tap Back up now or, if you turn on automatic backups (a Pro feature), every day and soon after you change something. The backup goes to your Google account only; the developer cannot see or access it. Backlogue cannot see any other files in your Drive. You can disconnect Google Drive at any time in Settings.</p>
@@ -74,10 +68,10 @@
 <p>Your journal is kept in the app's private storage on your device, which other apps cannot read. Everything Backlogue sends over the internet travels over encrypted (HTTPS) connections. No system is perfectly secure, so please keep your phone locked and your API keys private.</p>
 
 <h2>How long data is kept</h2>
-<p>Your data stays on your device until you delete it or uninstall the app. A Drive backup stays in your own Google Drive until you delete it. The developer keeps no copy of your journal. If you share usage data, Google Analytics deletes data linked to the random ID after 14 months; totals that aren't linked to it may be kept longer. Backlogue's lookup relay keeps cached IGDB answers for up to a day; they contain nothing about who searched. Google Play keeps its own purchase records, and lookup services keep their own request logs, under their own policies.</p>
+<p>Your data stays on your device until you delete it or uninstall the app. A Drive backup stays in your own Google Drive until you delete it. The developer keeps no copy of your journal. If you share usage data, PostHog deletes it after one year, which can take up to two more months to finish. Backlogue's lookup relay keeps cached IGDB answers for up to a day; they contain nothing about who searched. Google Play keeps its own purchase records, and lookup services keep their own request logs, under their own policies.</p>
 
 <h2>Where data is processed</h2>
-<p>The services Backlogue connects to (Backlogue's lookup relay on Cloudflare, IGDB and Twitch, AniList, MangaUpdates, Open Library, Trakt, Steam and Google, and the websites you save links to) may process requests in the United States or other countries. Your phone sends those requests only when you use the related feature. Usage data, if you share it, is processed by Google.</p>
+<p>The services Backlogue connects to (Backlogue's lookup relay on Cloudflare, IGDB and Twitch, AniList, MangaUpdates, Open Library, Trakt, Steam and Google, and the websites you save links to) may process requests in the United States or other countries. Your phone sends those requests only when you use the related feature. Usage data, if you share it, is stored by PostHog in the European Union.</p>
 
 <h2>Google API services</h2>
 <p>Backlogue's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from your Google Drive is used only to save and restore your own Backlogue backup. It is never used for advertising, never sold, never read by a person, and never transferred to anyone else.</p>
@@ -99,7 +93,7 @@
 <li><strong>Stop sharing usage data</strong> by turning off Share usage data in Settings, which also deletes the random ID from your phone.</li>
 <li><strong>Remove your Steam key or your own IGDB key</strong> in the app's Settings to delete the stored keys.</li>
 </ul>
-<p>The developer does not hold a copy of your journal, so there is no journal to delete on our side. Usage data you already shared is not tied to your name or email address, so we can't pick out yours, and it is deleted after 14 months. If you have questions or want help, email <a href="mailto:support.backlogue@gmail.com">support.backlogue@gmail.com</a> and we will respond within 30 days. Step-by-step instructions are also on the <a href="../delete-data/">delete your data</a> page.</p>
+<p>The developer does not hold a copy of your journal, so there is no journal to delete on our side. Usage data you already shared is not tied to your name or email address, so we can't pick out yours, and it is deleted after about a year. If you have questions or want help, email <a href="mailto:support.backlogue@gmail.com">support.backlogue@gmail.com</a> and we will respond within 30 days. Step-by-step instructions are also on the <a href="../delete-data/">delete your data</a> page.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the updated version will be posted here with a new effective date. Significant changes will also be noted in the app's release notes.</p>

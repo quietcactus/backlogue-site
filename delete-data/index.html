@@ -24,14 +24,14 @@
 </header>
 <main>
 <h1>Backlogue: how to delete your data</h1>
-<p class="meta">Updated <time datetime="2026-12-24">December 24, 2026</time></p>
+<p class="meta">Updated <time datetime="2026-12-25">December 25, 2026</time></p>
 <p>Backlogue (by quietcactus) has no accounts. Your library, notes and photos are stored on your phone, and the developer does not hold a copy. The only server Backlogue uses is a small relay for game lookups, which keeps no record of who searched. If you chose to share usage data, that goes to PostHog, an analytics service. Here is how to delete everything.</p>
 
 <h2>On your phone</h2>
 <ul>
 <li><strong>Delete individual entries</strong> from within the app at any time.</li>
 <li><strong>Delete everything</strong> by clearing the app's storage (Android Settings &gt; Apps &gt; Backlogue &gt; Storage &gt; Clear storage) or by uninstalling the app.</li>
-<li><strong>Stop sharing usage data</strong>, if you turned it on, with <strong>Share usage data</strong> in Settings. This also deletes the random ID it used, and anything not sent yet, from your phone.</li>
+<li><strong>Stop sharing usage data</strong>, if you turned it on, with <strong>Share usage data</strong> in Settings. This also deletes anything not sent yet. To delete what you already shared, see below.</li>
 <li><strong>Remove your Steam key or your own IGDB key</strong> in the app's Settings to delete the stored keys.</li>
 </ul>
 
@@ -41,6 +41,15 @@
 <li>Open Google Drive on the web, go to Settings &gt; Manage apps, find Backlogue and choose <strong>Delete hidden app data</strong>.</li>
 <li>Optionally, remove Backlogue's access in your Google account's security settings (Third-party apps and services).</li>
 </ol>
+
+<h2 id="usage">Usage data (if you shared it)</h2>
+<p>Usage data is stored with PostHog under a random ID, not your name. The ID is only kept on your phone, so <strong>do this before you uninstall the app or clear its storage</strong>.</p>
+<ol>
+<li>In Backlogue, open <strong>Settings</strong> and tap <strong>Delete what I've shared</strong>, under Share usage data.</li>
+<li>Tap <strong>Email request</strong>. Your email app opens with your ID filled in. You can also copy the ID and send it to <a href="mailto:support.backlogue@gmail.com?subject=Delete%20my%20usage%20data">support.backlogue@gmail.com</a> yourself.</li>
+<li>Send the email. We delete everything stored under that ID and reply within 30 days.</li>
+</ol>
+<p>Asking also turns sharing off, so nothing new is sent. If you no longer have the ID, the data is deleted on its own after about a year.</p>
 
 <h2>What is kept</h2>
 <p>The developer keeps no copy of your journal. If you shared usage data, PostHog keeps it for about a year, linked only to a random ID and never to your name or email address. Backlogue's game lookup relay keeps no logs of searches, only a shared cache of IGDB's answers for up to a day. If you bought Pro, Google Play keeps its own record of the purchase under Google's policies. Lookup services such as IGDB, AniList, MangaUpdates, Open Library, Trakt and Steam, and websites whose links you save (which Backlogue visits once to read the page title), may keep their own request logs under their own policies.</p>

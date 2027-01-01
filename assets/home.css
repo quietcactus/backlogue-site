@@ -33,10 +33,6 @@
     padding-block: 1rem;
 }
 
-.home .brand svg {
-    width: 1.2rem;
-}
-
 .home h1 {
     font-size: clamp(2.3rem, 5.4vw, 3.9rem);
     line-height: 1.08;

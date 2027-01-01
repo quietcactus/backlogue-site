@@ -3,39 +3,174 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Backlogue</title>
-<meta name="description" content="Backlogue privacy policy, data deletion and terms of service.">
+<title>Backlogue: a journal for your games, anime and manga</title>
+<meta name="description" content="A cozy journal for the games, anime, manga, visual novels, books, movies and series you play, watch and read. For Android, with no account and no ads.">
+<meta property="og:title" content="Backlogue">
+<meta property="og:description" content="A cozy home for your never-ending backlog.">
+<meta property="og:type" content="website">
 <meta name="theme-color" content="#12121C" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F7F6FB" media="(prefers-color-scheme: light)">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./assets/site.css">
+<link rel="stylesheet" href="./assets/home.css">
 </head>
-<body>
-<div class="wrap">
-<header class="site">
-<a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="#7C6CFF"/><circle cx="16" cy="13" r="4.2" fill="#12121C"/><path d="M13.6 15.5h4.8l1.4 8.5h-7.6z" fill="#12121C"/></svg><span>Backlogue</span></a>
+<body class="home">
+<header class="site row">
+<a class="brand" href="./"><svg viewBox="17 7 30 51" aria-hidden="true"><path fill="#7C6CFF" d="M17 24a15 15 0 1 1 30 0a15 15 0 1 1-30 0z"/><path fill="#7C6CFF" d="M24 32l-5 24h26l-5-24z"/><path fill="#F2EFE9" d="M32 15l6 9-6 9-6-9z"/></svg><span>Backlogue</span></a>
+<nav class="site" aria-label="On this page">
+<a href="#features">Features</a>
+<a href="#privacy">Your Data</a>
+<a href="#pro">Free and Pro</a>
+</nav>
+</header>
+
+<main>
+<section class="hero row">
+<div class="pitch">
+<h1>A cozy home for your <span>never-ending</span> backlog</h1>
+<p>Backlogue is a journal for everything you play, watch and read. Track where you left off, jot down what happened, and never again wonder &ldquo;wait, who was that guy?&rdquo;</p>
+<p class="get">Coming Soon to Google Play</p>
+<!-- On launch day, use this line in place of the one above (it appears twice on this page):
+<a class="get" href="https://play.google.com/store/apps/details?id=com.backlogue.app">Get It on Google Play</a>
+-->
+<p class="small">For Android 8 and up. No account, no ads.</p>
+</div>
+<div class="stage">
+<svg class="keyhole" viewBox="17 9 30 47" aria-hidden="true"><path fill="#7C6CFF" d="M17 24a15 15 0 1 1 30 0a15 15 0 1 1-30 0z"/><path fill="#7C6CFF" d="M24 32l-5 24h26l-5-24z"/></svg>
+<div class="phone"><img src="./assets/home/library.webp" width="740" height="1604" alt="The Library in Backlogue: Frieren on episode 18, Chainsaw Man on chapter 112 and Elden Ring at 64 hours"></div>
+<img class="float note" src="./assets/home/note.webp" alt="A note titled Flamme's notes: Flamme's notes explain why she kept the flower spell. Ties back to my Ep 7 theory.">
+<img class="float daily" src="./assets/home/daily.webp" alt="Honkai: Star Rail checked off in the dailies list">
+</div>
+</section>
+
+<section class="kinds" aria-label="What you can keep in Backlogue">
+<ul class="row">
+<li class="game"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M176,112H152a8,8,0,0,1,0-16h24a8,8,0,0,1,0,16ZM104,96H96V88a8,8,0,0,0-16,0v8H72a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0v-8h8a8,8,0,0,0,0-16ZM241.48,200.65a36,36,0,0,1-54.94,4.81c-.12-.12-.24-.24-.35-.37L146.48,160h-37L69.81,205.09l-.35.37A36.08,36.08,0,0,1,44,216,36,36,0,0,1,8.56,173.75a.68.68,0,0,1,0-.14L24.93,89.52A59.88,59.88,0,0,1,83.89,40H172a60.08,60.08,0,0,1,59,49.25c0,.06,0,.12,0,.18l16.37,84.17a.68.68,0,0,1,0,.14A35.74,35.74,0,0,1,241.48,200.65ZM172,144a44,44,0,0,0,0-88H83.89A43.9,43.9,0,0,0,40.68,92.37l0,.13L24.3,176.59A20,20,0,0,0,58,194.3l41.92-47.59a8,8,0,0,1,6-2.71Zm59.7,32.59-8.74-45A60,60,0,0,1,172,160h-4.2L198,194.31a20.09,20.09,0,0,0,17.46,5.39,20,20,0,0,0,16.23-23.11Z"/></svg><span>Games</span></li>
+<li class="anime"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M229.5,113,166.06,89.94,143,26.5a16,16,0,0,0-30,0L89.94,89.94,26.5,113a16,16,0,0,0,0,30l63.44,23.07L113,229.5a16,16,0,0,0,30,0l23.07-63.44L229.5,143a16,16,0,0,0,0-30ZM157.08,152.3a8,8,0,0,0-4.78,4.78L128,223.9l-24.3-66.82a8,8,0,0,0-4.78-4.78L32.1,128l66.82-24.3a8,8,0,0,0,4.78-4.78L128,32.1l24.3,66.82a8,8,0,0,0,4.78,4.78L223.9,128Z"/></svg><span>Anime</span></li>
+<li class="manga"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V96H40V56ZM40,112H96v88H40Zm176,88H112V112H216v88Z"/></svg><span>Manga</span></li>
+<li class="vn"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M88,104a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H96A8,8,0,0,1,88,104Zm8,40h64a8,8,0,0,0,0-16H96a8,8,0,0,0,0,16ZM232,56V184a16,16,0,0,1-16,16H155.57l-13.68,23.94a16,16,0,0,1-27.78,0L100.43,200H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Zm-16,0H40V184h65.07a8,8,0,0,1,7,4l16,28,16-28a8,8,0,0,1,7-4H216Z"/></svg><span>Visual Novels</span></li>
+<li class="book"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M208,24H72A32,32,0,0,0,40,56V224a8,8,0,0,0,8,8H192a8,8,0,0,0,0-16H56a16,16,0,0,1,16-16H208a8,8,0,0,0,8-8V32A8,8,0,0,0,208,24Zm-8,160H72a31.82,31.82,0,0,0-16,4.29V56A16,16,0,0,1,72,40H200Z"/></svg><span>Books</span></li>
+<li class="movie"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M216,104H102.09L210,75.51a8,8,0,0,0,5.68-9.84l-8.16-30a15.93,15.93,0,0,0-19.42-11.13L35.81,64.74a15.75,15.75,0,0,0-9.7,7.4,15.51,15.51,0,0,0-1.55,12L32,111.56c0,.14,0,.29,0,.44v88a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V112A8,8,0,0,0,216,104ZM192.16,40l6,22.07-22.62,6L147.42,51.83Zm-66.69,17.6,28.12,16.24-36.94,9.75L88.53,67.37Zm-79.4,44.62-6-22.08,26.5-7L94.69,89.4ZM208,200H48V120H208v80Z"/></svg><span>Movies</span></li>
+<li class="tv"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M216,64H147.31l34.35-34.34a8,8,0,1,0-11.32-11.32L128,60.69,85.66,18.34A8,8,0,0,0,74.34,29.66L108.69,64H40A16,16,0,0,0,24,80V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V80A16,16,0,0,0,216,64ZM40,80H144V200H40ZM216,200H160V80h56V200Zm-16-84a12,12,0,1,1-12-12A12,12,0,0,1,200,116Zm0,48a12,12,0,1,1-12-12A12,12,0,0,1,200,164Z"/></svg><span>Series</span></li>
+</ul>
+</section>
+
+<section class="pair row" id="features">
+<article class="panel">
+<h2>Keep up with your dailies</h2>
+<p>Every game with dailies in one list, soonest reset first. Check a game off and it's ready again after the reset. Forgot one? Get a reminder 1 to 8 hours ahead.</p>
+<div class="phone"><img src="./assets/home/dailies.webp" width="740" height="1604" alt="The dailies list: Pokémon GO and Genshin Impact still to do, Honkai: Star Rail done" loading="lazy"></div>
+</article>
+<article class="panel">
+<h2>Know what's coming next</h2>
+<p>See your next releases, get alerts for new episodes and chapters, and set as many of your own reminders as you like.</p>
+<div class="phone"><img src="./assets/home/up-next.webp" width="740" height="1604" alt="Coming Up Next: reminders and release days, each with the days left" loading="lazy"></div>
+</article>
+</section>
+
+<section class="left-off row">
+<div class="pitch">
+<h2>Always know where you left off</h2>
+<p>Log an episode, chapter, page or play session in a couple of taps. Covers and details fill themselves in, so there's less typing and more playing.</p>
+<ul class="plain">
+<li>Sort your shelf into In Progress, Backlog, Completed and Shelved</li>
+<li>Track rewatches, replays and visual novel routes</li>
+<li>Bring your MyAnimeList list along</li>
+<li>Keep the Now Playing widget on your home screen</li>
+<li>Can't decide what's next? Let Backlogue pick for you</li>
+</ul>
+</div>
+<div class="duo">
+<div class="phone"><img src="./assets/home/series.webp" width="740" height="1604" alt="Arcane at episode 6 of 18, with a button to log episode 7" loading="lazy"></div>
+<div class="phone"><img src="./assets/home/game.webp" width="740" height="1604" alt="Elden Ring at 64.5 hours and 72% complete, with a build and a checklist below" loading="lazy"></div>
+</div>
+</section>
+
+<section class="notes">
+<div class="row">
+<h2>Notes that remember the story for you</h2>
+<p>Write down characters, places, theories and favorite moments as you go. Come back months later and catch up in a minute.</p>
+<div class="trio">
+<div class="phone"><img src="./assets/home/editor.webp" width="740" height="1604" alt="Editing an Elden Ring build note with stats and gear" loading="lazy"></div>
+<div class="phone"><img src="./assets/home/notes.webp" width="740" height="1604" alt="Notes on Frieren: Beyond Journey&#39;s End" loading="lazy"></div>
+<div class="phone"><img src="./assets/home/search.webp" width="740" height="1604" alt="Searching every note for the word spell" loading="lazy"></div>
+</div>
+</div>
+</section>
+
+<section class="pair row">
+<article class="panel">
+<h2>See your story so far</h2>
+<p>Hours, episodes, chapters and pages at a glance, plus what you collect and where it all stands.</p>
+<div class="phone"><img src="./assets/home/stats.webp" width="740" height="1604" alt="Stats: 11 titles on the shelf, 110 hours played and 467 episodes" loading="lazy"></div>
+</article>
+<article class="panel">
+<h2>Cozy at night, bright by day</h2>
+<p>Pick the Cozy dark theme or Daylight. Both are free.</p>
+<div class="phone split"><img src="./assets/home/library.webp" width="740" height="1604" alt="The Library, half in the dark Cozy theme and half in the light Daylight theme" loading="lazy"><img class="day" src="./assets/home/daylight.webp" width="740" height="1604" alt="" loading="lazy"></div>
+</article>
+</section>
+
+<section class="yours" id="privacy">
+<div class="row">
+<svg viewBox="17 9 30 47" aria-hidden="true"><path fill="#7C6CFF" d="M17 24a15 15 0 1 1 30 0a15 15 0 1 1-30 0z"/><path fill="#7C6CFF" d="M24 32l-5 24h26l-5-24z"/><path fill="#F2EFE9" d="M32 15l6 9-6 9-6-9z"/></svg>
+<div>
+<h2>Your shelf, your business</h2>
+<p>Your library, notes, ratings and photos live on your phone. We never see or store them. There's no account to make and there are no ads, and usage sharing is off unless you turn it on.</p>
+<p>Export everything anytime, or save a copy to your own Google Drive. <a href="privacy/">Read the privacy policy</a></p>
+</div>
+</div>
+</section>
+
+<section class="plans row" id="pro">
+<h2>Free to keep, with a little more if you want it</h2>
+<div class="cols">
+<div>
+<h3>Free</h3>
+<p>The core journal, with room for 60 titles.</p>
+<ul class="plain">
+<li>Notes, ratings, tags and search</li>
+<li>Dailies for three games</li>
+<li>Episode and chapter alerts for three titles</li>
+<li>Your next three releases, plus your own reminders</li>
+<li>Export, and backup to your own Google Drive</li>
+<li>Cozy and Daylight themes</li>
+</ul>
+</div>
+<div class="pro">
+<h3>Backlogue Pro</h3>
+<p>One purchase, no subscription.</p>
+<ul class="plain">
+<li>Unlimited titles, dailies and alerts</li>
+<li>Full release calendar, day by day</li>
+<li>Automatic Google Drive backups</li>
+<li>Steam sync for your library, playtime and achievements</li>
+<li>Full stats with your bookshelf, streaks and highlights</li>
+<li>Eight extra themes, three more widgets and your own note templates</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="end row">
+<h2>Happy logging!</h2>
+<p class="get">Coming Soon to Google Play</p>
+<!-- On launch day, use this line in place of the one above (it appears twice on this page):
+<a class="get" href="https://play.google.com/store/apps/details?id=com.backlogue.app">Get It on Google Play</a>
+-->
+</section>
+</main>
+
+<footer class="site row">
 <nav class="site" aria-label="Pages">
 <a href="./privacy/">Privacy</a>
-<a href="./delete-data/">Delete your data</a>
+<a href="./delete-data/">Delete Your Data</a>
 <a href="./terms/">Terms</a>
 <a href="./credits/">Credits</a>
 </nav>
-</header>
-<main>
-<h1>Backlogue</h1>
-<p class="meta">A personal journal for the games, manga, anime, visual novels, books, movies and TV shows you play, read and watch.</p>
-<p>Your library, notes, ratings and photos live on your phone. Backlogue has no accounts and no ads. Sharing how you use the app is off unless you turn it on, and never includes your titles or notes.</p>
-<div class="cards">
-<a class="card" href="privacy/"><h2>Privacy policy</h2><p>What data the app handles, where it goes, and how you can delete it.</p></a>
-<a class="card" href="delete-data/"><h2>Delete your data</h2><p>How to remove everything from your phone and your Google Drive backup.</p></a>
-<a class="card" href="terms/"><h2>Terms of service</h2><p>The rules for using Backlogue and Backlogue Pro.</p></a>
-<a class="card" href="credits/"><h2>Credits</h2><p>The services and artwork Backlogue relies on.</p></a>
-</div>
-</main>
-<footer class="site">
 <p>Backlogue is made by quietcactus. Questions? <a href="mailto:support.backlogue@gmail.com">support.backlogue@gmail.com</a></p>
+<p>Titles and artwork belong to their respective owners. Game details come from <a href="https://www.igdb.com">IGDB.com</a>. Backlogue uses Trakt but is not endorsed or certified by Trakt.</p>
 </footer>
-</div>
 </body>
 </html>

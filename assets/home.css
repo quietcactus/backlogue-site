@@ -11,9 +11,26 @@
     margin-inline: auto;
 }
 
+/* Keeps the keyhole from widening the page on narrow phones. */
+.home main {
+    overflow-x: clip;
+}
+
+/* Easy to tap with a thumb. */
+.home .brand,
+.home nav.site a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+}
+
+.home nav.site {
+    row-gap: 0;
+}
+
 .home header.site {
     margin-block: 0;
-    padding-block: 1.5rem;
+    padding-block: 1rem;
 }
 
 .home .brand svg {
@@ -57,6 +74,7 @@
     background: #7c6cff;
     color: #12121c;
     font-weight: 650;
+    white-space: nowrap;
     text-decoration: none;
 }
 
@@ -353,8 +371,7 @@ a.get:hover {
 
 @media (max-width: 860px) {
     .hero,
-    .left-off,
-    .pair {
+    .left-off {
         grid-template-columns: minmax(0, 1fr);
     }
 
@@ -370,6 +387,10 @@ a.get:hover {
 
     .pair {
         margin-block: 4rem;
+    }
+
+    .panel {
+        padding: 2rem 1.75rem 0;
     }
 
     .kinds ul {
@@ -394,6 +415,17 @@ a.get:hover {
     }
 }
 
+@media (max-width: 640px) {
+    .pair {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .kinds ul {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 @media (max-width: 560px) {
     .home header.site {
         justify-content: flex-start;
@@ -401,11 +433,11 @@ a.get:hover {
     }
 
     .stage .phone {
-        width: 15rem;
+        width: min(15rem, 62vw);
     }
 
     .float {
-        width: 13.5rem;
+        width: min(13.5rem, 58vw);
     }
 
     .float.note {
@@ -422,14 +454,22 @@ a.get:hover {
     }
 
     .panel .phone {
-        width: 17rem;
+        width: min(17rem, 100%);
     }
 
+    /* Overlapped, so each screen is big enough to read. */
     .duo {
-        gap: 0.75rem;
+        display: flex;
+        gap: 0;
+    }
+
+    .duo .phone:last-child {
+        margin-left: -18%;
     }
 
     .duo .phone {
+        flex: none;
+        width: 59%;
         border-width: 0.3rem;
         border-radius: 1.4rem;
     }
@@ -450,6 +490,12 @@ a.get:hover {
 
     .cols > div {
         padding: 1.6rem 1.5rem 1rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .get {
+        padding-inline: 1.2rem;
     }
 }
 

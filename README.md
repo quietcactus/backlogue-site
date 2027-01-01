@@ -12,4 +12,4 @@ Plain HTML and CSS, no build step, no scripts, no tracking. Fonts (Inter, Sora) 
 
 To edit a page, change its `index.html` and push to `main`. Update the effective date at the top when the wording changes.
 
-Homepage pictures (`assets/home/`) are real app screens from `store-screenshots/` in the app repo, without captions, saved as 740 px wide WebP. On launch day, swap the two "Coming Soon to Google Play" lines in `index.html` for the link in the comment under each.
+Homepage pictures (`assets/home/`) are real app screens from `store-screenshots/` in the app repo, without captions, saved as 740 px wide WebP.
